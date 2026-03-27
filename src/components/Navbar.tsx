@@ -31,9 +31,9 @@ const Navbar = () => {
       }`}
     >
       <div className="container mx-auto px-6 py-4 flex items-center justify-between">
-        <a href="#" className="font-display text-lg font-bold text-foreground">
+        <Link to="/" className="font-display text-lg font-bold text-foreground">
           Dr. AA <span className="text-gradient-gold">Usman</span>
-        </a>
+        </Link>
 
         {/* Desktop */}
         <div className="hidden md:flex items-center gap-8">
