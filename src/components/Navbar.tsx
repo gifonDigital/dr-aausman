@@ -1,11 +1,17 @@
 import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
+import { Link, useLocation } from "react-router-dom";
 
-const links = [
+const hashLinks = [
   { href: "#about", label: "About" },
   { href: "#journey", label: "Journey" },
   { href: "#organizations", label: "Organizations" },
   { href: "#contact", label: "Contact" },
+];
+
+const pageLinks = [
+  { href: "/projects", label: "Projects" },
+  { href: "/credentials", label: "Credentials" },
 ];
 
 const Navbar = () => {
