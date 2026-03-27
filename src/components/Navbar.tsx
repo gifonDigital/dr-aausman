@@ -58,15 +58,15 @@ const Navbar = () => {
       {/* Mobile menu */}
       {open && (
         <div className="md:hidden bg-background/95 backdrop-blur-md border-b border-border px-6 pb-4">
-          {links.map((l) => (
-            <a
-              key={l.href}
-              href={l.href}
-              onClick={() => setOpen(false)}
-              className="block py-2 text-muted-foreground font-body text-sm hover:text-primary transition-colors"
-            >
+          {location.pathname === "/" && hashLinks.map((l) => (
+            <a key={l.href} href={l.href} onClick={() => setOpen(false)} className="block py-2 text-muted-foreground font-body text-sm hover:text-primary transition-colors">
               {l.label}
             </a>
+          ))}
+          {pageLinks.map((l) => (
+            <Link key={l.href} to={l.href} onClick={() => setOpen(false)} className={`block py-2 font-body text-sm transition-colors ${location.pathname === l.href ? "text-primary" : "text-muted-foreground hover:text-primary"}`}>
+              {l.label}
+            </Link>
           ))}
         </div>
       )}
