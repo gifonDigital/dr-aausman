@@ -37,14 +37,15 @@ const Navbar = () => {
 
         {/* Desktop */}
         <div className="hidden md:flex items-center gap-8">
-          {links.map((l) => (
-            <a
-              key={l.href}
-              href={l.href}
-              className="text-muted-foreground font-body text-sm hover:text-primary transition-colors"
-            >
+          {location.pathname === "/" && hashLinks.map((l) => (
+            <a key={l.href} href={l.href} className="text-muted-foreground font-body text-sm hover:text-primary transition-colors">
               {l.label}
             </a>
+          ))}
+          {pageLinks.map((l) => (
+            <Link key={l.href} to={l.href} className={`font-body text-sm transition-colors ${location.pathname === l.href ? "text-primary" : "text-muted-foreground hover:text-primary"}`}>
+              {l.label}
+            </Link>
           ))}
         </div>
 
