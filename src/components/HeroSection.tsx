@@ -44,7 +44,7 @@ const HeroSection = () => {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.5 }}
-          className="font-display italic text-xl md:text-2xl text-muted-foreground max-w-3xl mx-auto mb-4"
+          className="font-display italic text-xl md:text-2xl text-white max-w-3xl mx-auto mb-4"
         >
           "Geography is destiny. But intelligence makes geography power."
         </motion.p>
