@@ -27,7 +27,7 @@ const HeroSection = () => {
           transition={{ duration: 0.8 }}
           className="text-primary font-body tracking-[0.3em] uppercase text-sm mb-6"
         >
-          Founder & CEO — RESLARC Group Nigeria
+          Founder & CEO — RESLARC Group & GIFON
         </motion.p>
 
         <motion.h1
@@ -87,7 +87,7 @@ const HeroSection = () => {
       </div>
 
       {/* Scroll indicator */}
-      <motion.div
+      {/* <motion.div
         animate={{ y: [0, 10, 0] }}
         transition={{ repeat: Infinity, duration: 2 }}
         className="absolute bottom-8 left-1/2 -translate-x-1/2"
@@ -95,7 +95,7 @@ const HeroSection = () => {
         <div className="w-5 h-8 border-2 border-primary/40 rounded-full flex justify-center pt-1">
           <div className="w-1 h-2 bg-primary rounded-full" />
         </div>
-      </motion.div>
+      </motion.div> */}
     </section>
   );
 };

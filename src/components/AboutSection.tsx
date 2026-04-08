@@ -56,7 +56,7 @@ const AboutSection = () => {
 
             <div className="mt-8 grid grid-cols-2 gap-6">
               <div className="border-l-2 border-primary pl-4">
-                <p className="font-display text-2xl font-bold text-primary">30+</p>
+                <p className="font-display text-2xl font-bold text-primary">48+</p>
                 <p className="text-sm text-muted-foreground">Years of Advocacy</p>
               </div>
               <div className="border-l-2 border-primary pl-4">
