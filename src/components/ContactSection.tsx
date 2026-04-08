@@ -19,7 +19,7 @@ const ContactSection = () => {
             For inquiries, collaborations, or speaking engagements, reach out directly.
           </p>
 
-          <div className="flex flex-col sm:flex-row gap-6 justify-center mb-12">
+          <div className="flex flex-col sm:flex-row gap-6 justify-center mb-6">
             <a
               href="mailto:draausman@gifon.org.ng"
               className="flex items-center gap-3 px-6 py-4 bg-card border border-border rounded-lg hover:border-primary/40 transition-colors"
@@ -35,6 +35,24 @@ const ContactSection = () => {
             >
               <Globe className="w-5 h-5 text-primary" />
               <span className="text-foreground font-body text-sm">www.gifon.org.ng</span>
+            </a>
+          </div>
+          <div className="flex flex-col sm:flex-row gap-6 justify-center mb-12">
+            <a
+              href="mailto:contactme@draausman.net"
+              className="flex items-center gap-3 px-6 py-4 bg-card border border-border rounded-lg hover:border-primary/40 transition-colors"
+            >
+              <Mail className="w-5 h-5 text-primary" />
+              <span className="text-foreground font-body text-sm">contactme@draausman.net</span>
+            </a>
+            <a
+              href="https://www.reslarc.ng"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-3 px-6 py-4 bg-card border border-border rounded-lg hover:border-primary/40 transition-colors"
+            >
+              <Globe className="w-5 h-5 text-primary" />
+              <span className="text-foreground font-body text-sm">www.reslarc.ng</span>
             </a>
           </div>
 

@@ -5,10 +5,10 @@ const orgs = [
   {
     icon: Building2,
     name: "RESLARC Group Nigeria",
-    role: "Founder & CEO",
+    role: "Founder/CEO",
     description:
       "Remote Sensing and Land Resources Consultants — a pioneer geospatial company founded in 1995. RESLARC introduced geospatial applications in defense, agriculture, environmental monitoring, and beyond. Home to RESLARC Academy, training the next generation of analysts.",
-    link: null,
+    link: "https://www.reslarc.ng",
   },
   {
     icon: Globe,
@@ -49,7 +49,7 @@ const OrganizationsSection = () => {
           viewport={{ once: true }}
           className="text-center mb-16"
         >
-          <p className="text-primary tracking-[0.2em] uppercase text-sm font-body mb-3">Organizations</p>
+          {/* <p className="text-primary tracking-[0.2em] uppercase text-sm font-body mb-3">Organizations</p> */}
           <h2 className="font-display text-3xl md:text-4xl font-bold text-foreground">
             Building <span className="text-gradient-gold">Institutions</span>
           </h2>

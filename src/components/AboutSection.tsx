@@ -1,5 +1,5 @@
-import { motion } from "framer-motion";
-import portrait from "@/assets/portrait.jpg";
+import { motion } from "framer-motion"
+import portrait from "@/assets/portrait.jpg"
 
 const AboutSection = () => {
   return (
@@ -26,8 +26,8 @@ const AboutSection = () => {
               <div className="absolute inset-0 bg-gradient-to-t from-background/60 to-transparent" />
             </div>
             {/* Decorative corner */}
-            <div className="absolute -top-4 -left-4 w-16 h-16 border-t-2 border-l-2 border-primary rounded-tl-lg" />
-            <div className="absolute -bottom-4 -right-4 w-16 h-16 border-b-2 border-r-2 border-primary rounded-br-lg" />
+            {/* <div className="absolute -top-4 -left-4 w-16 h-16 border-t-2 border-l-2 border-primary rounded-tl-lg" /> */}
+            {/* <div className="absolute -bottom-4 -right-4 w-16 h-16 border-b-2 border-r-2 border-primary rounded-br-lg" /> */}
           </motion.div>
 
           {/* Bio */}
@@ -37,30 +37,63 @@ const AboutSection = () => {
             viewport={{ once: true }}
             transition={{ duration: 0.8, delay: 0.2 }}
           >
-            <p className="text-primary tracking-[0.2em] uppercase text-sm font-body mb-3">About</p>
+            <p className="text-primary tracking-[0.2em] uppercase text-sm font-body mb-3">
+              About
+            </p>
             <h2 className="font-display text-3xl md:text-4xl font-bold text-foreground mb-6">
               A Visionary for{" "}
               <span className="text-gradient-gold">Nigeria's Future</span>
             </h2>
             <div className="space-y-4 text-muted-foreground font-body leading-relaxed">
               <p>
-                Dr. AA Usman is a pioneer in Geospatial Intelligence (GEOINT) in Nigeria and Africa. With over three decades of relentless advocacy, research, and institution-building, he has dedicated his career to transforming how Nigeria leverages spatial data for national security, development, and diplomacy.
-              </p>
-              <p>
-                His academic journey in geography, mapping, and spatial sciences evolved into a professional calling — driven by the conviction that Nigeria, Africa's most populous nation, cannot navigate 21st-century challenges without the power of modern geospatial tools.
-              </p>
-              <p>
-                As Founder & CEO of <strong className="text-foreground">RESLARC Group Nigeria</strong> and Founder & Chair of the Board of Trustees of <strong className="text-foreground">GIFON</strong>, Dr. Usman has bridged academia, industry, and policy to build Nigeria's geospatial capacity from the ground up.
+                Dr. AA Usman stands as one of Nigeria’s foremost pioneers in
+                Geospatial Intelligence (GEOINT) and a respected voice across
+                Africa’s spatial innovation landscape. For over four decades, he
+                has led relentless advocacy, groundbreaking research, and
+                institution building efforts dedicated to transforming how
+                Nigeria harnesses the power of spatial data for national
+                security, sustainable development, economic growth, and
+                strategic diplomacy.
+                <br />
+                <br />
+                His academic foundation in geography, mapping, and spatial
+                sciences evolved into a lifelong professional mission, anchored
+                in the conviction that Nigeria, Africa’s most populous nation,
+                cannot effectively confront 21st century challenges without the
+                integration of modern geospatial technologies and intelligence
+                systems. As Founder & CEO of {" "}
+                <strong className="text-foreground">
+                  RESLARC Group Nigeria
+                </strong>{" "} and
+                Founder/Chairman of the Board of Trustees of the Geospatial
+                Intelligence Foundation of Nigeria (
+                <strong className="text-foreground">GIFON</strong>), Dr. Usman has
+                successfully bridged academia, industry, innovation, and public
+                policy, laying the institutional foundation for Nigeria’s
+                geospatial capacity from the ground up.
+                <br />
+                <br />
+                Through his visionary leadership, he continues to champion a
+                future where geospatial intelligence becomes central to critical
+                infrastructure protection, decision support, national
+                resilience, youth innovation, and Africa’s strategic
+                competitiveness in the global knowledge economy.
               </p>
             </div>
 
             <div className="mt-8 grid grid-cols-2 gap-6">
               <div className="border-l-2 border-primary pl-4">
-                <p className="font-display text-2xl font-bold text-primary">48+</p>
-                <p className="text-sm text-muted-foreground">Years of Advocacy</p>
+                <p className="font-display text-2xl font-bold text-primary">
+                  48+
+                </p>
+                <p className="text-sm text-muted-foreground">
+                  Years of Advocacy
+                </p>
               </div>
               <div className="border-l-2 border-primary pl-4">
-                <p className="font-display text-2xl font-bold text-primary">1995</p>
+                <p className="font-display text-2xl font-bold text-primary">
+                  1995
+                </p>
                 <p className="text-sm text-muted-foreground">RESLARC Founded</p>
               </div>
             </div>
@@ -68,7 +101,7 @@ const AboutSection = () => {
         </div>
       </div>
     </section>
-  );
-};
+  )
+}
 
-export default AboutSection;
+export default AboutSection
