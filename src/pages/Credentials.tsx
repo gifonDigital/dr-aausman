@@ -183,7 +183,7 @@ const Credentials = () => {
           <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="mb-10">
             <div className="flex items-center gap-3 mb-2">
               <Mic className="w-6 h-6 text-primary" />
-              <p className="text-primary tracking-[0.15em] uppercase text-sm font-body">Speaking</p>
+              <p className="text-primary tracking-[0.15em] uppercase text-sm font-body">Participation & Speaking</p>
             </div>
             <h2 className="font-display text-3xl md:text-4xl font-bold text-foreground">
               Conferences & <span className="text-gradient-gold">Presentations</span>

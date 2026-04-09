@@ -12,19 +12,16 @@ const QuoteSection = () => {
           transition={{ duration: 0.8 }}
           className="max-w-3xl mx-auto text-center"
         >
-          <div className="text-secondary text-6xl font-display leading-none mb-4">
-            "
-          </div>
-          <p className="font-display text-xl md:text-2xl text-secondary italic leading-relaxed">
-            Without GEOINT, Nigeria is blind in an era where other nations are
+          <p className="font-display text-xl md:text-2xl text-white italic leading-relaxed">
+            "Without GEOINT, Nigeria is blind in an era where other nations are
             seeing the world in sharper detail than ever before. The world is
             moving faster than ever, driven by data, technology, and foresight. <br />
             We cannot afford to lag. GEOINT is not the future; it is the
-            present.
+            present."
           </p>
           <footer className="mt-6">
             <div className="section-divider max-w-24 mx-auto mb-4" />
-            <p className="text-secondary font-body text-sm tracking-wider">
+            <p className="text-white font-body text-sm tracking-wider">
               Dr. AA Usman
             </p>
           </footer>
