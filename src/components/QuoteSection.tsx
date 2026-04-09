@@ -2,8 +2,8 @@ import { motion } from "framer-motion"
 
 const QuoteSection = () => {
   return (
-    <section className="py-20 relative overflow-hidden">
-      <div className="absolute inset-0 geo-grid opacity-10" />
+    <section className="py-20 relative overflow-hidden bg-gold">
+      <div className="absolute inset-0 geo-grid opacity-30" />
       <div className="container mx-auto px-6 relative z-10">
         <motion.blockquote
           initial={{ opacity: 0, scale: 0.95 }}
@@ -12,10 +12,10 @@ const QuoteSection = () => {
           transition={{ duration: 0.8 }}
           className="max-w-3xl mx-auto text-center"
         >
-          <div className="text-primary text-6xl font-display leading-none mb-4">
+          <div className="text-secondary text-6xl font-display leading-none mb-4">
             "
           </div>
-          <p className="font-display text-xl md:text-2xl text-foreground italic leading-relaxed">
+          <p className="font-display text-xl md:text-2xl text-secondary italic leading-relaxed">
             Without GEOINT, Nigeria is blind in an era where other nations are
             seeing the world in sharper detail than ever before. The world is
             moving faster than ever, driven by data, technology, and foresight. <br />
@@ -24,7 +24,7 @@ const QuoteSection = () => {
           </p>
           <footer className="mt-6">
             <div className="section-divider max-w-24 mx-auto mb-4" />
-            <p className="text-primary font-body text-sm tracking-wider">
+            <p className="text-secondary font-body text-sm tracking-wider">
               Dr. AA Usman
             </p>
           </footer>

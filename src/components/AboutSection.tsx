@@ -44,7 +44,7 @@ const AboutSection = () => {
               A Visionary for{" "}
               <span className="text-gradient-gold">Nigeria's Future</span>
             </h2>
-            <div className="space-y-4 text-muted-foreground font-body leading-relaxed">
+            <div className="space-y-4 text-muted-foreground text-justify font-body leading-relaxed">
               <p>
                 Dr. AA Usman stands as one of Nigeria’s foremost pioneers in
                 Geospatial Intelligence (GEOINT) and a respected voice across
@@ -62,12 +62,12 @@ const AboutSection = () => {
                 cannot effectively confront 21st century challenges without the
                 integration of modern geospatial technologies and intelligence
                 systems. As Founder & CEO of {" "}
-                <strong className="text-foreground">
+                <strong className="text-foreground font-[cooper]">
                   RESLARC Group Nigeria
                 </strong>{" "} and
                 Founder/Chairman of the Board of Trustees of the Geospatial
                 Intelligence Foundation of Nigeria (
-                <strong className="text-foreground">GIFON</strong>), Dr. Usman has
+                <strong className="text-foreground font-[cooper]">GIFON</strong>), Dr. Usman has
                 successfully bridged academia, industry, innovation, and public
                 policy, laying the institutional foundation for Nigeria’s
                 geospatial capacity from the ground up.
@@ -81,7 +81,7 @@ const AboutSection = () => {
               </p>
             </div>
 
-            <div className="mt-8 grid grid-cols-2 gap-6">
+            <div className="mt-8 grid grid-cols-3 gap-6">
               <div className="border-l-2 border-primary pl-4">
                 <p className="font-display text-2xl font-bold text-primary">
                   48+
@@ -94,7 +94,13 @@ const AboutSection = () => {
                 <p className="font-display text-2xl font-bold text-primary">
                   1995
                 </p>
-                <p className="text-sm text-muted-foreground">RESLARC Founded</p>
+                <p className="text-sm text-muted-foreground"><span className="font-[cooper]">RESLARC</span> Founded</p>
+              </div>
+              <div className="border-l-2 border-primary pl-4">
+                <p className="font-display text-2xl font-bold text-primary">
+                  2023
+                </p>
+                <p className="text-sm text-muted-foreground"><span className="font-[cooper]">GIFON</span> Founded</p>
               </div>
             </div>
           </motion.div>

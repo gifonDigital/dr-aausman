@@ -279,7 +279,7 @@ const Projects = () => {
               >
                 <span className="text-primary font-display text-sm font-semibold">{p.period}</span>
                 <h3 className="font-display text-lg font-bold text-foreground mt-1 mb-2">{p.title}</h3>
-                <p className="text-muted-foreground font-body text-sm leading-relaxed">{p.description}</p>
+                <p className="text-muted-foreground font-body text-justify text-sm leading-relaxed">{p.description}</p>
                 {p.items && (
                   <ul className="mt-3 space-y-1">
                     {p.items.map((item, j) => (

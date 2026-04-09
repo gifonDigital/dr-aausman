@@ -1,5 +1,5 @@
-import { motion } from "framer-motion";
-import heroBg from "@/assets/hero-bg.jpg";
+import { motion } from "framer-motion"
+import heroBg from "@/assets/hero-bg.jpg"
 
 const HeroSection = () => {
   return (
@@ -13,7 +13,7 @@ const HeroSection = () => {
           width={1920}
           height={1080}
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-background/70 via-background/50 to-background" />
+        <div className="absolute inset-0 bg-gradient-to-b from-background/30 via-background/70 to-background" />
       </div>
 
       {/* Grid overlay */}
@@ -27,7 +27,8 @@ const HeroSection = () => {
           transition={{ duration: 0.8 }}
           className="text-primary font-body tracking-[0.3em] uppercase text-sm mb-6"
         >
-          Founder & CEO — RESLARC Group & GIFON
+          Founder & CEO & Chair, Board of Trustees —{" "}
+          <span className="font-[cooper]">RESLARC Group & GIFON</span>
         </motion.p>
 
         <motion.h1
@@ -62,7 +63,8 @@ const HeroSection = () => {
           transition={{ duration: 0.8, delay: 1 }}
           className="text-muted-foreground text-lg max-w-2xl mx-auto"
         >
-          Pioneering Geospatial Intelligence (GEOINT) in Nigeria — transforming how a nation sees, secures, and develops itself.
+          Pioneering Geospatial Intelligence (GEOINT) in Nigeria, transforming
+          how a nation sees, secures, and develops itself.
         </motion.p>
 
         <motion.div
@@ -85,19 +87,8 @@ const HeroSection = () => {
           </a>
         </motion.div>
       </div>
-
-      {/* Scroll indicator */}
-      {/* <motion.div
-        animate={{ y: [0, 10, 0] }}
-        transition={{ repeat: Infinity, duration: 2 }}
-        className="absolute bottom-8 left-1/2 -translate-x-1/2"
-      >
-        <div className="w-5 h-8 border-2 border-primary/40 rounded-full flex justify-center pt-1">
-          <div className="w-1 h-2 bg-primary rounded-full" />
-        </div>
-      </motion.div> */}
     </section>
-  );
-};
+  )
+}
 
-export default HeroSection;
+export default HeroSection

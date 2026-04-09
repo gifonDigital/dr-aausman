@@ -44,7 +44,7 @@ const ProfessionSection = () => {
             <h2 className="font-display text-3xl md:text-4xl font-bold text-foreground mb-4">
               Geospatial & Environmental <span className="text-gradient-gold">Consultant</span>
             </h2>
-            <p className="text-muted-foreground font-body leading-relaxed text-sm mb-6">
+            <p className="text-muted-foreground font-body text-justify leading-relaxed text-sm mb-6">
               Over 48 years of cumulative experience (1978–present) in GEOINT, Remote Sensing, GIS, Aerial Mapping, Satellite Imagery Intelligence (IMINT), Environmental Management, and Land Resources Development.
             </p>
 
@@ -68,7 +68,7 @@ const ProfessionSection = () => {
             <h2 className="font-display text-3xl md:text-4xl font-bold text-foreground mb-4">
               The <span className="text-gradient-gold">RESLARC Group</span>
             </h2>
-            <p className="text-muted-foreground font-body leading-relaxed text-sm mb-6">
+            <p className="text-muted-foreground font-body leading-relaxed text-justify text-sm mb-6">
               As Founder & CEO, Dr. Usman has built the RESLARC Group into a continental conglomerate spanning geospatial intelligence, energy, environmental services, and capacity building.
             </p>
 
