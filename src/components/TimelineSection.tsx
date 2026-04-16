@@ -1,6 +1,7 @@
 import { AnimatePresence, motion } from "framer-motion"
 import { useState } from "react"
 import { ArrowRight, ArrowUpRight, X } from "lucide-react"
+import { Link } from "react-router-dom"
 
 const milestones = [
   {
@@ -112,13 +113,13 @@ const TimelineSection = () => {
           </button>
         </div>
         <div className="relative max-w-4xl mx-auto flex pt-6 justify-center">
-          <a
-            href="/thequest"
+          <Link
+            to="/thequest"
             className="px-8 py-3 group inline-flex items-center bg-primary text-primary-foreground font-body font-semibold tracking-wide rounded transition-all hover:shadow-[var(--shadow-gold)] hover:scale-105"
           >
             Read The Quest
             <ArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
-          </a>
+          </Link>
         </div>
       </div>
       {/* modal */}
@@ -309,10 +310,16 @@ const TimelineSection = () => {
                     Founder & Executive Chairman
                     <br />
                     Geospatial Intelligence Foundation of Nigeria
-                    <span className="font-[cooper] text-green-700"> (GIFON)</span>
+                    <span className="font-[cooper] text-green-700">
+                      {" "}
+                      (GIFON)
+                    </span>
                     <br />
                     Founder/Chief Executive,{" "}
-                    <span className="font-[cooper] text-[#d4af37]">RESLARC</span> Group
+                    <span className="font-[cooper] text-[#d4af37]">
+                      RESLARC
+                    </span>{" "}
+                    Group
                     {/* <br />
                     Read more:{" "}
                     <a
