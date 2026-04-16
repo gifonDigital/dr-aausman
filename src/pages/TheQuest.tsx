@@ -11,7 +11,6 @@ import PartSix from "@/components/sections/PartSix"
 import PartSeven from "@/components/sections/PartSeven"
 import PartEight from "@/components/sections/PartEight"
 import Navbar from "@/components/Navbar"
-import Footer from "@/components/Footer"
 
 export default function App() {
   const [activeSection, setActiveSection] = useState<string>("introduction")

@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import { Compass, Building2 } from "lucide-react";
 
 const specializations = [
-  "Conceptualization, Design, Construction & Operations of GEOINT Data Interoperability Centres (GIDAC)",
+  "Design, Construction & Operations of GEOINT Data Interoperability Centres (GIDAC)",
   "GEOINT Interpretation, Analysis & Reporting",
   "Aerial Mapping and Map Production",
   "Geographic Information Systems (GIS)",
@@ -18,16 +18,46 @@ const specializations = [
 ];
 
 const reslarcCompanies = [
-  "RESLARC Nigeria Limited",
-  "RESLARC Tiger Centre",
-  "RESLARC Data Lab",
-  "RESLARC SpeedTechnologies",
-  "RESLARC Cyber-INT",
-  "RESLARC Academy",
-  "RESLARC Global Trade",
-  "RESLARC Energy",
-  "RESLARC BIO-ECO",
-  "RESLARC CAST-MP (Centre for Advanced Spatial Technologies and Mapping)",
+  {
+    name: "RESLARC Group",
+    tagline: "Geospatial Intelligence & Environmental Services",
+  },
+  {
+    name: "RESLARC Tiger Centre",
+    tagline: "The power of Visualization tools to GEOINT",
+  },
+  {
+    name: "RESLARC Data Lab",
+    tagline: "Data As A Service",
+  },
+  {
+    name: "RESLARC SpeedTechnologies",
+    tagline: "A driver of digital transformation and innovation",
+  },
+  {
+    name: "RESLARC Cyber-INT",
+    tagline: "A trusted cybersecurity and cyber intelligence partner",
+  },
+  {
+    name: "RESLARC Academy",
+    tagline: "To develop and sustain professionalism",
+  },
+  {
+    name: "RESLARC Global Trade",
+    tagline: "A gateway for intelligent global commerce",
+  },
+  {
+    name: "RESLARC Energy",
+    tagline: "A strategic partner in energy intelligence and sustainability",
+  },
+  {
+    name: "RESLARC BIO-ECO",
+    tagline: "A leader in environmental and climate intelligence in Africa",
+  },
+  {
+    name: "RESLARC CAST-MP",
+    tagline: "Centre for Advanced Spatial Technologies & Mapping. A technical powerhouse in advanced spatial technologies",
+  },
 ];
 
 const ProfessionSection = () => {
@@ -75,7 +105,8 @@ const ProfessionSection = () => {
             <div className="space-y-3">
               {reslarcCompanies.map((c, i) => (
                 <div key={i} className="bg-card border border-border rounded-lg px-4 py-3 hover:border-primary/40 transition-colors">
-                  <p className="text-foreground font-body text-sm font-medium">{c}</p>
+                  <p className="text-foreground font-[cooper] text-sm font-medium">{c.name}</p>
+                  <p className="text-muted-foreground font-body text-xs">{c.tagline}</p>
                 </div>
               ))}
               <div className="bg-card border border-primary/30 rounded-lg px-4 py-3">
