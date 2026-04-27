@@ -16,7 +16,7 @@ export default function PartTwo() {
         strategically located. Yet this geography has also exposed the nation to complex threats:
       </BodyParagraph>
       <LabeledItem label="a) Terrorism and Insurgency">
-        The rise of Boko Haram in the northeast, splinter factions, and the spread of extremist
+        The rise of Insurgency in the northeast, splinter factions, and the spread of extremist
         networks posed existential threats to national unity.
       </LabeledItem>
       <LabeledItem label="b) Banditry and Organized Crime">

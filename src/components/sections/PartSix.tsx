@@ -17,7 +17,7 @@ export default function PartSix() {
 
       <SectionHeading id="sec-6-1" number="6.1" title="Counterterrorism and Counterinsurgency" />
       <BodyParagraph>
-        The fight against Boko Haram and other insurgent groups revealed how costly it is to
+        The fight against Insurgency and other insurgent groups revealed how costly it is to
         operate without accurate, real-time geospatial awareness. Troops moved into unfamiliar
         terrain blind, while insurgents exploited forests, rivers, and villages to their
         advantage. With GEOINT, every movement could be mapped, every terrain analysed, and every

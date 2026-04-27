@@ -96,7 +96,7 @@ export default function PartOne() {
       </BodyParagraph>
       <BulletList
         items={[
-          'Boko Haram insurgency, farmer-herder conflicts, piracy in the Gulf of Guinea, climate-induced floods.',
+          'Insurgency, farmer-herder conflicts, piracy in the Gulf of Guinea, climate-induced floods.',
           'International partners were using geospatial tools to study Nigeria, but Nigeria was not yet studying itself.',
         ]}
       />
