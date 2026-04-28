@@ -12,6 +12,7 @@ const hashLinks = [
 const pageLinks = [
   { href: "/projects", label: "Projects" },
   { href: "/credentials", label: "Credentials" },
+  { href: "/gallery", label: "Gallery" },
   { href: "/thequest", label: "The Quest" },
 ];
 
