@@ -3,27 +3,20 @@ import { motion } from "framer-motion";
 import { X } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import goldcoin from "@/assets/usgif/gifon-usgif1.jpg";
+import goldcoin2 from "@/assets/usgif/gifon-usgif2.jpg";
+import goldcoin3 from "@/assets/usgif/gifon-usgif3.jpg";
 
 interface GalleryImage {
   src: string;
   caption: string;
-  category: string;
 }
 
 // Curated gallery using thematic Unsplash imagery (replace with actual photos when available)
 const images: GalleryImage[] = [
-  { src: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1200&q=80", caption: "Earth observation & satellite imagery — the foundation of GEOINT", category: "GEOINT" },
-  { src: "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=1200&q=80", caption: "Mapping Nigeria from space", category: "Remote Sensing" },
-  { src: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=1200&q=80", caption: "GEOINT infrastructure & ground systems", category: "Infrastructure" },
-  { src: "https://images.unsplash.com/photo-1573164713714-d95e436ab8d6?w=1200&q=80", caption: "Training the next generation of geospatial analysts", category: "Training" },
-  { src: "https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=1200&q=80", caption: "GIS analysis at RESLARC laboratories", category: "RESLARC" },
-  { src: "https://images.unsplash.com/photo-1551836022-deb4988cc6c0?w=1200&q=80", caption: "Aerial mapping operations", category: "Aerial Mapping" },
-  { src: "https://images.unsplash.com/photo-1497436072909-60f360e1d4b1?w=1200&q=80", caption: "Environmental impact assessment fieldwork", category: "Environmental" },
-  { src: "https://images.unsplash.com/photo-1560732488-7b5e485f6504?w=1200&q=80", caption: "Oil & gas concession mapping in the Niger Delta", category: "Oil & Gas" },
-  { src: "https://images.unsplash.com/photo-1517048676732-d65bc937f952?w=1200&q=80", caption: "International conferences & UN-GGIM engagements", category: "Conferences" },
-  { src: "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=1200&q=80", caption: "GIFON stakeholder engagement sessions", category: "GIFON" },
-  { src: "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=1200&q=80", caption: "Cartographic production at RESLARC Press", category: "Cartography" },
-  { src: "https://images.unsplash.com/photo-1614728263952-84ea256f9679?w=1200&q=80", caption: "Drone & UAV survey operations", category: "Aerial Mapping" },
+  { src: goldcoin, caption: "Dr AA. Usman recognized and honored with the USGIF GOLD COIN by the Chief Executive of the United States Geospatial Intelligence Foundation (USGIF) Ronda Schrenk" },
+  { src: goldcoin2, caption: "The Founder, Dr AA. Usman recognized and honored with the USGIF GOLD COIN by the Chief Executive of the United States Geospatial Intelligence Foundation (USGIF) Ronda Schrenk" },
+  { src: goldcoin3, caption: "The Founder, Dr AA. Usman recognized and honored with the USGIF GOLD COIN by the Chief Executive of the United States Geospatial Intelligence Foundation (USGIF) Ronda Schrenk" }
 ];
 
 const Gallery = () => {
@@ -67,9 +60,6 @@ const Gallery = () => {
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-background/95 via-background/30 to-transparent opacity-80 group-hover:opacity-100 transition-opacity" />
                 <div className="absolute bottom-0 left-0 right-0 p-4">
-                  <span className="inline-block text-xs font-body tracking-wider uppercase text-primary mb-1">
-                    {img.category}
-                  </span>
                   <p className="font-body text-sm text-foreground line-clamp-2">{img.caption}</p>
                 </div>
               </motion.button>
@@ -94,9 +84,6 @@ const Gallery = () => {
           <div className="max-w-5xl w-full" onClick={(e) => e.stopPropagation()}>
             <img src={active.src} alt={active.caption} className="w-full h-auto max-h-[80vh] object-contain rounded-lg" />
             <div className="text-center mt-4">
-              <span className="inline-block text-xs font-body tracking-wider uppercase text-primary mb-2">
-                {active.category}
-              </span>
               <p className="font-body text-foreground">{active.caption}</p>
             </div>
           </div>
